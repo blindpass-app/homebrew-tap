@@ -2,27 +2,27 @@
 class Blindpass < Formula
   desc "Run commands with secrets from your BlindPass vault, without printing them"
   homepage "https://blindpass.app"
-  version "0.2.127"
+  version "0.2.128"
 
   on_macos do
     on_arm do
-      url "https://blindpass.app/cli/0.2.127/blindpass-0.2.127-darwin-arm64.tar.gz"
-      sha256 "748072157b1259523d3de378434f06710553a250220db253a3fcd2bb22e7c7fe"
+      url "https://blindpass.app/cli/0.2.128/blindpass-0.2.128-darwin-arm64.tar.gz"
+      sha256 "ef414a1599ff63ba8cd9bcc76def064e364c75484ee8520d0441dd209f287c60"
     end
     on_intel do
-      url "https://blindpass.app/cli/0.2.127/blindpass-0.2.127-darwin-x64.tar.gz"
-      sha256 "f9b674b720be68e12dc8684980aff5fb37d06b9baef507e00af3b19b91cc7cdb"
+      url "https://blindpass.app/cli/0.2.128/blindpass-0.2.128-darwin-x64.tar.gz"
+      sha256 "09e6e2bad759705fa9c3d6d4a69247ef9684ce544a77ae8f2632816ba76699c0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://blindpass.app/cli/0.2.127/blindpass-0.2.127-linux-arm64.tar.gz"
-      sha256 "a65be5f32fb8b9017d877608a1275b9e49afc71bd8d449540de577004277e855"
+      url "https://blindpass.app/cli/0.2.128/blindpass-0.2.128-linux-arm64.tar.gz"
+      sha256 "92a29f30bc1ba6cb8b5cd73d65399e9f6172a97fdf8bdd94083790610ab580bd"
     end
     on_intel do
-      url "https://blindpass.app/cli/0.2.127/blindpass-0.2.127-linux-x64.tar.gz"
-      sha256 "bf575554152fdacd37943e2466fea741d2f6262bdeedfabfdcfba6eb027b9478"
+      url "https://blindpass.app/cli/0.2.128/blindpass-0.2.128-linux-x64.tar.gz"
+      sha256 "c0e829de2bfcdff857663900b910a12d7bd46fb5a53c12f77dfef1741779f573"
     end
   end
 
